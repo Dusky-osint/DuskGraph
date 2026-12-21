@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#070809">
+<meta name="description" content="Dusk Graph — бесплатное приложение для создания графов связей в 2D и 3D. Работайте вместе или офлайн на Windows, macOS и в браузере.">
+<meta name="referrer" content="no-referrer">
+<title>Dusk Graph — графы связей в 2D и 3D</title>
+<link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="./assets/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./assets/site.css">
+<script defer src="./assets/release.js"></script>
+<script defer src="./assets/horizon.js"></script>
+<script defer src="./assets/site.js"></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></symbol>
+<symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+<symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
+<symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+<symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></symbol>
+<symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></symbol>
+<symbol id="i-users-round" viewBox="0 0 24 24"><path d="M18 21a8 8 0 0 0-16 0"/><circle cx="10" cy="8" r="5"/><path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+<symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+<symbol id="i-hard-drive" viewBox="0 0 24 24"><line x1="22" x2="2" y1="12" y2="12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/><line x1="6" x2="6.01" y1="16" y2="16"/><line x1="10" x2="10.01" y1="16" y2="16"/></symbol>
+<symbol id="i-file-archive" viewBox="0 0 24 24"><path d="M10 12v-1"/><path d="M10 18v-2"/><path d="M10 7V6"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M15.5 22H18a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v16a2 2 0 0 0 .274 1.01"/><circle cx="10" cy="20" r="2"/></symbol>
+<symbol id="i-monitor" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></symbol>
+<symbol id="i-mouse-pointer-2" viewBox="0 0 24 24"><path d="M4.037 4.688a.495.495 0 0 1 .651-.651l16 6.5a.5.5 0 0 1-.063.947l-6.124 1.58a2 2 0 0 0-1.438 1.435l-1.579 6.126a.5.5 0 0 1-.947.063z"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><rect x="14" y="3" width="5" height="18" rx="1"/><rect x="5" y="3" width="5" height="18" rx="1"/></symbol>
+<symbol id="i-move" viewBox="0 0 24 24"><path d="M12 2v20"/><path d="m15 19-3 3-3-3"/><path d="m19 9 3 3-3 3"/><path d="M2 12h20"/><path d="m5 9-3 3 3 3"/><path d="m9 5 3-3 3 3"/></symbol>
+<symbol id="i-orbit" viewBox="0 0 24 24"><path d="M20.341 6.484A10 10 0 0 1 10.266 21.85"/><path d="M3.659 17.516A10 10 0 0 1 13.74 2.152"/><circle cx="12" cy="12" r="3"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/></symbol>
+<symbol id="i-mouse" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="7"/><path d="M12 6v4"/></symbol>
+<symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-link-2" viewBox="0 0 24 24"><path d="M9 17H7A5 5 0 0 1 7 7h2"/><path d="M15 7h2a5 5 0 1 1 0 10h-2"/><line x1="8" x2="16" y1="12" y2="12"/></symbol>
+<symbol id="i-music-2" viewBox="0 0 24 24"><circle cx="8" cy="18" r="4"/><path d="M12 18V2l7 4"/></symbol>
+<symbol id="i-building-2" viewBox="0 0 24 24"><path d="M10 12h4"/><path d="M10 8h4"/><path d="M14 21v-3a2 2 0 0 0-4 0v3"/><path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"/><path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></symbol>
+<symbol id="i-calendar-days" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/><path d="M16 18h.01"/></symbol>
+<symbol id="i-radio" viewBox="0 0 24 24"><path d="M16.247 7.761a6 6 0 0 1 0 8.478"/><path d="M19.075 4.933a10 10 0 0 1 0 14.134"/><path d="M4.925 19.067a10 10 0 0 1 0-14.134"/><path d="M7.753 16.239a6 6 0 0 1 0-8.478"/><circle cx="12" cy="12" r="2"/></symbol>
+<symbol id="i-headphones" viewBox="0 0 24 24"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></symbol>
+<symbol id="i-file-text" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+<symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-external-link" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+<symbol id="i-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-laptop" viewBox="0 0 24 24"><path d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z"/><path d="M20.054 15.987H3.946"/></symbol>
+<symbol id="i-minimize-2" viewBox="0 0 24 24"><path d="m14 10 7-7"/><path d="M20 10h-6V4"/><path d="m3 21 7-7"/><path d="M4 14h6v6"/></symbol>
+<symbol id="i-maximize-2" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></symbol>
+<symbol id="i-at-sign" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></symbol>
+<symbol id="i-user-round" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></symbol>
+<symbol id="i-messages-square" viewBox="0 0 24 24"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/><path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1"/></symbol>
+<symbol id="i-briefcase-business" viewBox="0 0 24 24"><path d="M12 12h.01"/><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M22 13a18.15 18.15 0 0 1-20 0"/><rect width="20" height="14" x="2" y="6" rx="2"/></symbol>
+<symbol id="i-file-badge-2" viewBox="0 0 24 24"><path d="m13.69 12.479 1.29 4.88a.5.5 0 0 1-.697.591l-1.844-.849a1 1 0 0 0-.88.001l-1.846.85a.5.5 0 0 1-.693-.593l1.29-4.88"/><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-scan-face" viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01"/><path d="M15 9h.01"/></symbol>
+<symbol viewBox="0 0 36 36" id="i-logo"><path stroke="none" fill="currentColor" d="M1 18a17 17 0 0 1 34 0z M1.2 20H34.8L34 23H2Z M3.5 25H32.5L30 28H6Z M8.5 30H27.5Q18 36.5 8.5 30"/></symbol>
+<symbol id="i-telegram" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M22.4 3.15c-.5-.42-1.3-.25-1.92-.03L2.72 10.1c-1.24.5-1.25 1.2-.12 1.56l4.66 1.49 10.9-6.79c.5-.3.79.12.38.49l-8.76 7.91-.32 4.64c.38 0 .55-.19.78-.41l2.43-2.36 4.99 3.7c.96.53 1.65.25 1.91-.88l3.1-14.68c.15-.74.1-1.29-.27-1.62Z"/></symbol>
+<symbol id="i-win" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M1.6 3.8 10.3 2.6V11.3H1.6ZM11.55 2.42 22.5.88V11.3H11.55ZM1.6 12.6H10.3V21.4L1.6 20.18ZM11.55 12.6H22.5V23.1L11.55 21.56Z"/></symbol>
+<symbol id="i-mac" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M17.32 1c.17 1.24-.48 2.71-1.31 3.66-.82.95-2.09 1.7-3.38 1.57-.18-1.21.49-2.59 1.27-3.49.86-.99 2.27-1.67 3.42-1.74Zm3.93 15.97c-.45 1.14-.66 1.65-1.26 2.65-.87 1.38-2.11 3.25-3.66 3.26-1.37.02-1.72-.91-3.6-.9-1.9 0-2.28.92-3.64.9-1.54-.01-2.72-1.7-3.6-3.08C3 16 2.72 11.49 4.27 9.07c1.1-1.71 2.87-2.7 4.54-2.7 1.7 0 2.78.92 4.17.92 1.35 0 2.2-.92 4.14-.92 1.49 0 3.04.82 4.15 2.15-3.65 2.1-3.07 7.27-.02 8.45Z"/></symbol>
+</svg>
+<main>
+<section class="hero" id="home">
+  <div class="landscape" aria-hidden="true">
+    <canvas id="sky"></canvas>
+    <div class="light"></div>
+    <div class="moon"></div>
+    <canvas id="surface"></canvas>
+    <canvas id="links"></canvas>
+    <div class="fade"></div>
+  </div>
+  <header class="wrap">
+    <a class="brand" href="#home"><svg class="ic ic-logo" aria-hidden="true"><use href="#i-logo"></use></svg>Dusk Graph</a>
+    <nav id="nav">
+      <a href="#features" data-en="Features">Возможности</a>
+      <a href="#download" data-en="Download">Скачать</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://t.me/duskgraph" target="_blank" rel="noopener" class="nav-tg">Telegram <svg class="ic ic-arrow-up-right" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+    </nav>
+    <div class="tools">
+      <div class="language">
+        <button id="lang" aria-expanded="false" aria-controls="languages" aria-label="Язык / Language"><svg class="ic ic-globe" aria-hidden="true"><use href="#i-globe"></use></svg><span>RU</span><svg class="ic ic-chevron-down" aria-hidden="true"><use href="#i-chevron-down"></use></svg></button>
+        <div id="languages" hidden>
+          <button lang="ru" data-lang="ru">Русский <svg class="ic ic-check" aria-hidden="true"><use href="#i-check"></use></svg></button>
+          <button lang="en" data-lang="en">English <svg class="ic ic-check" aria-hidden="true"><use href="#i-check"></use></svg></button>
+        </div>
+      </div>
+      <a href="https://t.me/duskgraph" target="_blank" rel="noopener" class="social"><svg class="ic ic-telegram" aria-hidden="true"><use href="#i-telegram"></use></svg> Telegram</a>
+      <button id="hamburger" aria-label="Меню / Menu" aria-controls="nav" aria-expanded="false"><svg class="ic ic-menu" aria-hidden="true"><use href="#i-menu"></use></svg><svg class="ic ic-x" aria-hidden="true"><use href="#i-x"></use></svg></button>
+    </div>
+  </header>
+  <div class="intro">
+    <a class="release" href="#download"><span class="status"></span><span data-en="Version">Версия</span> <span data-version></span><svg class="ic ic-chevron-right" aria-hidden="true"><use href="#i-chevron-right"></use></svg></a>
+    <h1>Dusk Graph</h1>
+    <p data-en="Explore connections between people, places<br> and events on a shared 2D and 3D canvas.">Визуализируйте связи между людьми, местами<br> и событиями на одной доске в 2D и 3D.</p>
+    <div class="ctas">
+      <a class="btn fill" href="#download"><svg class="ic ic-download" aria-hidden="true"><use href="#i-download"></use></svg> <span data-en="Download">Скачать</span></a>
+      <a class="btn glass" href="./app/index.html" target="_blank" rel="noopener"><span data-en="Open in browser">Открыть в браузере</span><svg class="ic ic-arrow-up-right" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+    </div>
+  </div>
+  <div class="bottom wrap">
+    <button id="audio" aria-pressed="false"><span class="bars"><i></i><i></i><i></i><i></i><i></i></span><span data-en="Sound off">Звук выкл.</span></button>
+    <a class="next" href="#features" aria-label="Возможности / Features"><svg class="ic ic-arrow-down" aria-hidden="true"><use href="#i-arrow-down"></use></svg></a>
+    <button id="motion" aria-pressed="false" aria-label="Приостановить анимацию"><svg class="ic ic-pause" aria-hidden="true"><use href="#i-pause"></use></svg><svg class="ic ic-play" aria-hidden="true"><use href="#i-play"></use></svg></button>
+  </div>
+</section>
+<section class="journey" id="features">
+  <div class="pinned">
+    <div class="story frame">
+      <div class="chapters">
+        <span class="kicker" data-en="Features">Возможности</span>
+        <h2 data-en="See the<br> bigger picture">Вся картина<br> связей</h2>
+        <div class="chapter-list">
+          <div class="chapter active">
+            <button type="button" aria-expanded="true" aria-controls="desc-0"><svg class="ic ic-layers" aria-hidden="true"><use href="#i-layers"></use></svg><span data-en="2D canvas">Доска в 2D</span><svg class="ic ic-chevron-right" aria-hidden="true"><use href="#i-chevron-right"></use></svg></button>
+            <div class="copy" id="desc-0"><p data-en="Add people, places, files and notes. Draw a line to show how two objects are connected.">Добавляйте людей, места, файлы и заметки. Соедините два объекта линией и подпишите, что их связывает.</p></div>
+          </div>
+          <div class="chapter">
+            <button type="button" aria-expanded="false" aria-controls="desc-1"><svg class="ic ic-box" aria-hidden="true"><use href="#i-box"></use></svg><span data-en="3D graph">Граф в 3D</span><svg class="ic ic-chevron-right" aria-hidden="true"><use href="#i-chevron-right"></use></svg></button>
+            <div class="copy" id="desc-1"><p data-en="Look at the same data from a new angle. Drag the graph to rotate it and follow connections in depth.">Взгляните на те же данные под другим углом. Вращайте граф, чтобы проследить связи между узлами.</p></div>
+          </div>
+          <div class="chapter">
+            <button type="button" aria-expanded="false" aria-controls="desc-2"><svg class="ic ic-users-round" aria-hidden="true"><use href="#i-users-round"></use></svg><span data-en="Work together">Совместная работа</span><svg class="ic ic-chevron-right" aria-hidden="true"><use href="#i-chevron-right"></use></svg></button>
+            <div class="copy" id="desc-2"><p data-en="Invite up to seven teammates with an invitation file. See edits and cursors live and discuss ideas in the board chat.">Пригласите до семи человек файлом доски. Следите за курсорами и правками в реальном времени, обсуждайте идеи в чате.</p></div>
+          </div>
+        </div>
+        <a class="text-link" href="./app/index.html" target="_blank" rel="noopener"><span data-en="Try in browser">Попробовать в браузере</span> <svg class="ic ic-arrow-up-right" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+      </div>
+      <div class="graph-outer">
+        <div class="canvas" id="board" role="group" aria-label="Демонстрационный граф / Example graph">
+          <div class="dotfield"></div>
+          <div class="diagram">
+            <svg id="edges" viewBox="0 0 800 620" aria-hidden="true"></svg>
+            <div id="nodes"></div>
+            <div class="cursor p1"><svg class="ic ic-mouse-pointer-2" aria-hidden="true"><use href="#i-mouse-pointer-2"></use></svg><span data-en="Mira">Мира</span></div>
+            <div class="cursor p2"><svg class="ic ic-mouse-pointer-2" aria-hidden="true"><use href="#i-mouse-pointer-2"></use></svg><span data-en="Alex">Саша</span></div>
+          </div>
+          <div class="graph-actions">
+            <button id="expand" aria-expanded="false" aria-label="Развернуть граф"><svg class="ic ic-maximize-2" aria-hidden="true"><use href="#i-maximize-2"></use></svg><svg class="ic ic-minimize-2" aria-hidden="true"><use href="#i-minimize-2"></use></svg></button>
+          <div class="mode"><button data-mode="0" class="selected" aria-pressed="true"><svg class="ic ic-layers" aria-hidden="true"><use href="#i-layers"></use></svg> 2D</button><button data-mode="1" aria-pressed="false"><svg class="ic ic-box" aria-hidden="true"><use href="#i-box"></use></svg> 3D</button></div></div>
+          <span class="drag-hint"><svg class="ic ic-move" aria-hidden="true"><use href="#i-move"></use></svg> <span data-en="Drag a node">Потяните за узел</span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="download">
+  <div class="orbits" aria-hidden="true"><div class="halo"></div><canvas id="orbit"></canvas><svg class="ic ic-logo" aria-hidden="true"><use href="#i-logo"></use></svg></div>
+  <div class="download-head">
+    <span class="kicker"><span data-en="Version">Версия</span> <span data-version></span></span>
+    <h2 data-en="Download Dusk Graph">Скачать Dusk Graph</h2>
+    <p data-en="Free to use. Personal projects stay on your device.">Бесплатно. Личные проекты остаются на вашем устройстве.</p>
+  </div>
+  <div class="platforms frame">
+    <article>
+      <svg class="ic ic-win" aria-hidden="true"><use href="#i-win"></use></svg><h3>Windows</h3>
+      <p data-en="Windows 10 and 11 · x86, x64, ARM64">Windows 10 и 11 · x86, x64, ARM64</p>
+      <a class="btn fill" download data-file="win"><svg class="ic ic-download" aria-hidden="true"><use href="#i-download"></use></svg><span data-en="Download .exe">Скачать .exe</span></a>
+      <a class="alt" download data-file="portable"><span data-en="Portable version">Портативная версия</span> .zip <svg class="ic ic-arrow-down" aria-hidden="true"><use href="#i-arrow-down"></use></svg></a>
+    </article>
+    <article>
+      <svg class="ic ic-mac" aria-hidden="true"><use href="#i-mac"></use></svg><h3>macOS</h3>
+      <p data-en="macOS 13 or later · Intel and Apple Silicon">macOS 13+ · Intel и Apple Silicon</p>
+      <a class="btn fill" download data-file="mac"><svg class="ic ic-download" aria-hidden="true"><use href="#i-download"></use></svg><span data-en="Download .dmg">Скачать .dmg</span></a>
+      <a class="alt" download data-file="maczip"><span data-en="App archive">Архив приложения</span> .zip <svg class="ic ic-arrow-down" aria-hidden="true"><use href="#i-arrow-down"></use></svg></a>
+    </article>
+    <article>
+      <svg class="ic ic-globe" aria-hidden="true"><use href="#i-globe"></use></svg><h3 data-en="Browser">Браузер</h3>
+      <p data-en="Any modern browser · No installation">Современный браузер · Без установки</p>
+      <a class="btn fill" href="./app/index.html" target="_blank" rel="noopener"><span data-en="Open in browser">Открыть в браузере</span><svg class="ic ic-arrow-up-right" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+      <a class="alt" download data-file="web"><span data-en="Offline version">Офлайн-версия</span> .zip <svg class="ic ic-arrow-down" aria-hidden="true"><use href="#i-arrow-down"></use></svg></a>
+    </article>
+  </div>
+  <div class="requirements">
+    <button id="requirements"><svg class="ic ic-shield-check" aria-hidden="true"><use href="#i-shield-check"></use></svg><span data-en="System requirements and installation">Системные требования и установка</span></button>
+    <a href="./downloads/SHA256SUMS.txt" download>SHA-256 <svg class="ic ic-arrow-down" aria-hidden="true"><use href="#i-arrow-down"></use></svg></a>
+  </div>
+</section>
+<section id="faq" class="frame">
+  <div><span class="kicker" data-en="FAQ">FAQ</span><h2 data-en="Common<br> questions">Частые<br> вопросы</h2></div>
+  <div class="questions">
+    <details><summary><span data-en="Is an account required?">Нужна ли регистрация?</span><svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"></use></svg></summary><p data-en="No. Create a project and get started. To collaborate, choose a nickname. An optional account lets you bring access to shared boards to another device.">Нет. Создайте проект и начинайте работать. Для общей доски достаточно выбрать ник. Аккаунт пригодится, если хотите перенести доступ к общим доскам на другое устройство.</p></details>
+<details><summary><span data-en="Can I work offline?">Можно ли работать без интернета?</span><svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"></use></svg></summary><p data-en="Yes. Install the app or unzip the offline version and open DuskGraph.html in your browser. Sync, maps and panoramas require internet access.">Да. Установите приложение или распакуйте офлайн-версию и откройте DuskGraph.html в браузере. Для синхронизации, карт и панорам понадобится интернет.</p></details>
+<details><summary><span data-en="How do I invite someone?">Как пригласить человека на доску?</span><svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"></use></svg></summary><p data-en="Click the arrow next to the project name, start a session and download an invitation. Send the .dusk.json file to your teammate to open via Import. Share it only with trusted people, since it grants editing access.">Нажмите на стрелку рядом с названием проекта, начните сеанс и скачайте приглашение. Отправьте файл .dusk.json участнику, чтобы он открыл его через «Импорт». Файл даёт право редактировать доску, поэтому передавайте его только тем, кому доверяете.</p></details>
+<details><summary><span data-en="Where are my projects stored?">Где хранятся мои проекты?</span><svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"></use></svg></summary><p data-en="Personal projects are stored locally. Open their folder in the desktop settings. Browser projects live in your browser profile and site storage. Export a JSON backup before clearing site data. Shared boards also have an encrypted server copy.">Личные доски сохраняются на устройстве. В приложении папку можно открыть из настроек. В браузере проекты привязаны к профилю и адресу сайта. Перед очисткой данных сохраните копию в JSON. Общие доски дополнительно хранятся на сервере в зашифрованном виде.</p></details>
+<details><summary><span data-en="What are the shared board limits?">Какие ограничения у общих досок?</span><svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"></use></svg></summary><p data-en="Up to 8 people and 4 MB per board. You can own up to 5 shared boards per library. Invitations from others do not count. After 30 days without a save, the server deletes its copy. Everyone keeps their local copies.">До 8 человек и 4 МБ на доску. В одной библиотеке можно создать до 5 своих общих досок. Приглашения других людей не учитываются. После 30 дней без сохранений сервер удаляет общую копию. Локальные копии остаются у участников.</p></details>
+<details><summary><span data-en="How do I export or transfer a graph?">Как сохранить граф или перенести его на другое устройство?</span><svg class="ic ic-plus" aria-hidden="true"><use href="#i-plus"></use></svg></summary><p data-en="Save a JSON copy and import it on another device to continue editing. Export an SVG to publish your graph as a vector illustration.">Сохраните копию в JSON и импортируйте её на другом устройстве, чтобы продолжить редактирование. Для публикации иллюстрации экспортируйте граф в SVG.</p></details>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="footer-art" aria-hidden="true"><canvas id="night"></canvas><div>Dusk Graph</div></div>
+  <div class="frame footer-row">
+    <a href="#home" class="brand"><svg class="ic ic-logo" aria-hidden="true"><use href="#i-logo"></use></svg>Dusk Graph</a>
+    <a href="https://t.me/duskgraph" target="_blank" rel="noopener">Telegram <svg class="ic ic-arrow-up-right" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+    <a href="#home"><span data-en="Back to top">Наверх</span> <svg class="ic ic-arrow-up" aria-hidden="true"><use href="#i-arrow-up"></use></svg></a>
+  </div>
+</footer>
+<dialog id="info">
+  <button class="close" aria-label="Закрыть / Close"><svg class="ic ic-x" aria-hidden="true"><use href="#i-x"></use></svg></button>
+  <h3 data-en="Installation">Установка</h3>
+  <strong>Windows</strong>
+  <p data-en="Windows 10 (x86, x64) or 11 (x64, ARM64). Requires WebView2 and .NET Framework 4.8, or 4.8.1 on ARM64. Run the installer or fully extract the portable ZIP.">Windows 10 (x86, x64) или 11 (x64, ARM64). Нужны WebView2 и .NET Framework 4.8, для ARM64 — 4.8.1. Запустите установщик или полностью распакуйте портативную версию.</p>
+  <strong>macOS</strong>
+  <p data-en="macOS 13 Ventura or later. Open the DMG, drag Dusk Graph to Applications and eject the disk image.">Начиная с macOS 13 Ventura. Откройте DMG, перетащите Dusk Graph в «Программы» и извлеките образ.</p>
+  <strong data-en="Before opening">Перед запуском</strong>
+  <p data-en="These builds do not have a verified publisher signature. Your OS may block them. Only open files from a trusted source and compare the SHA-256 checksum.">У сборок нет подтверждённой подписи издателя. Система может заблокировать запуск. Используйте файлы из доверенного источника и сверьте контрольную сумму SHA-256.</p>
+</dialog>
+</body>
+</html>
