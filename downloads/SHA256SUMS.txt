@@ -1,0 +1,5 @@
+183bb3a414067e85df6a9f7a94e3d558ce26381126b39c405387fb4187c3a284  DuskGraph-2.6.2-Windows-Setup.exe
+04882bdff9b5a6a11add5a7ae3184e75985d335ef47d999f54d117878e235823  DuskGraph-2.6.2-macOS-Universal.dmg
+2a04e5dc557aaec8a5531f4984ab0325b3f58a12c1a1978c5b4747c7a83b5ba0  DuskGraph-2.6.2-Windows-Portable.zip
+1a2649b85829934a76ffecc51d2375305f18754a4953a2c18538afe657269e30  DuskGraph-2.6.2-macOS-Universal.zip
+7a8dfed4a86e618cd052cef3f234d14f94f408e7a8ff5e929c154b6710c52209  DuskGraph-2.6.2-Offline.zip
